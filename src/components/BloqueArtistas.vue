@@ -3,7 +3,7 @@
     <v-col class="bloque" cols="10" md="9">
 
       <div>
-        <h1 class="titulo">Artistas</h1>
+        <h1 class="tituloa">Artistas</h1>
         <div class="botones-artistas">
           <button
             v-for="(artista, index) in store.artistas"
@@ -199,7 +199,7 @@ export default {
   margin: 5px;
 }
 
-.titulo {
+.tituloa {
   color: rgb(255,255,255);
   text-align: center;
 }

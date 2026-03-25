@@ -1,7 +1,7 @@
 <template>
   <v-container fluid class="fondo">
     <v-row justify="center" class="ma-3">
-      <h2>Datos de música</h2>
+      <h1>Datos de música</h1>
     </v-row>
 
     <div class="stack-horizontal">

@@ -3,7 +3,7 @@
         <v-col class="bloque" cols="10" md="9">
 
             <div>
-                <h1 class="titulo">Discos</h1>
+                <h1 class="tituloa">Discos</h1>
                 <div class="botones-artistas">
                     <button v-for="(disco, index) in store.discos" :key="disco.id"
                         :class="[index % 2 === 0 ? 'boton-blanco' : 'boton-gris', botonActivo ? 'activo' : 'inactivo']"
@@ -156,7 +156,7 @@ export default {
     padding-left: 5px;
 }
 
-.titulo {
+.tituloa {
     color: rgb(255, 255, 255);
     text-align: center;
 }

@@ -10,9 +10,9 @@
         Artistas
       </v-btn>
 
-      
-      <v-btn text to="/harry-potter" router>
-        Harry Potter
+
+      <v-btn text to="/disney" router>
+        Disney
       </v-btn>
 
     </v-app-bar>
